@@ -27,7 +27,7 @@ Welcome to the wiki of CSWALA.
       <tr>
         <td>Rawnok</td>
         <td>CSWALA AI</td>
-        <td>Developed CSWALA AI with React. Made project report for CSWALA.</td>
+        <td>Developed CSWALA AI with React. Prepared project report of CSWALA.</td>
       </tr>
       <tr>
         <td>Apra</td>
