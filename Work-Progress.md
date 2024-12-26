@@ -4,7 +4,7 @@
   </li>
   <li><b>Ovi: </b>Built Module Watching Platform including Navbar, Sticky Notes and Footer.
   </li>
-  <li><b>Rawnok: </b>Built CSWALA AI. Launched it on Vercel which can be accessed from every page.  link : [https://cswalai.vercel.app/]
+  <li><b>Rawnok: </b>Built CSWALA AI. Launched it on Vercel which can be accessed from every page. <a href="https://cswalai.vercel.app/">Link</a>
   </li>
   <li><b>Apra: </b>Built Frequently Asked Questions - FAQ including Navbar and Footer.
   </li>
